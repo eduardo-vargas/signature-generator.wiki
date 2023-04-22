@@ -18,7 +18,7 @@ For example
 
 - First we switch to main and pull to get the latest changes `git checkout main && git pull origin main`
 
-- Then we go back to our branch `git checkout -`
+- Then we go back to our branch `git checkout -` (adding an empty `-` will take you back to the previous working branch)
 
 - Then we [rebase](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase#:~:text=What%20is%20git%20rebase%3F,of%20a%20feature%20branching%20workflow.) (move our branch forward to now be a branch that branches off of the current main) `git rebase main`
 
