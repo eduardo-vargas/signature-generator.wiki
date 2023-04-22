@@ -23,7 +23,7 @@ For example
 - Then we [rebase](https://www.atlassian.com/git/tutorials/rewriting-history/git-rebase#:~:text=What%20is%20git%20rebase%3F,of%20a%20feature%20branching%20workflow.) (move our branch forward to now be a branch that branches off of the current main) `git rebase main`
 
 - VSCode will throw a warning pointing out exactly where the merge conflicts are 
-  >_**important:**_ only resolve the merge conflicts, don't fix any other things while rebasing
+  >🚨🚨_**important:**_ only resolve the merge conflicts, don't fix any other things while rebasing🚨🚨
    <img width="649" alt="image" src="https://user-images.githubusercontent.com/52969178/233794764-ffc93016-4ff3-43a0-a82d-669bae19c86b.png">
 
 - Once you navigate to the files with conflicts, they will be highlighted and you will get different options <br/>
