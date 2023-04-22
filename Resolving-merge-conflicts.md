@@ -37,6 +37,8 @@ For example
 
 - If there are merge conflicts, repeat the steps above
 
+- Once done, it will ask you if you want to modify your commit message, you can type `:wq` to `write` the commit history as it is and `quit` out of the editor
+
 - Once the rebase completes, do `git push -f` (force is needed since we moved all the changes from one point in time to the current version of  main)
 
 ### Summary
