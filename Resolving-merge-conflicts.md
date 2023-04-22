@@ -35,7 +35,7 @@ For example
 
 - After resolving all the conflicts in all files, do `git add . && git rebase --continue`
 
-- If there are merge conflicts, repeat the steps above
+- If there are any more merge conflicts, repeat the steps above
 
 - Once done, it will ask you if you want to modify your commit message, you can type `:wq` to `write` the commit history as it is and `quit` out of the editor
 
