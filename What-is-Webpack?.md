@@ -21,3 +21,8 @@ Most common web applications have a setup that looks like this:
 * **webpack.dev.js** - for local development, spins up the local server that will host the files and sets up the mode to development. Development mode does quick builds with low compression for better / faster development experience
 
 * **webpack.prod.js** - does not spin up a local server, configured for an optimized build (more tree-shaking, more compression, less source-maps)
+
+
+***
+
+Continue to [Deep Dive into our config →](https://github.com/evargast/signature-generator/wiki/Deep-Dive-into-our-config)
