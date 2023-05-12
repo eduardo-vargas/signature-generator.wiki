@@ -1,4 +1,3 @@
-# Bundlers
 ## What do they do?
 
 Most javascript / typescript applications will have multiple files (i.e. src/Component1, src/Component2), we do not want to serve the user hundreds of script tags to import each individual javascript file, right? That would be bunkers. So we use a bundler to turn all our files into compressed + merged versions of our files (bundled files) that we can serve to the users.
