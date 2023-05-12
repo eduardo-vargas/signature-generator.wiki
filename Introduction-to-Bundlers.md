@@ -28,3 +28,7 @@ Most javascript / typescript applications will have multiple files (i.e. src/Com
   * Files that you want to lazy load (load only when needed) will also be bundled into their own independent chunk.
 
 * **Tree shaking:** after the bundler navigates the files, files that are not within the dependency tree (meaning it has no dependency or relation to other files) can me "shaken off" (removed) from the bundled application. Tree shaking is vital for bundle optimization, we only bundle and serve files that the user needs.
+
+***
+
+Continue to [What is Webpack →](https://github.com/evargast/signature-generator/wiki/What-is-Webpack%3F)
